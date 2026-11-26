@@ -17,7 +17,7 @@ content:
     fields:
       - name: id
         label: شناسه
-        type: string
+        type: number
       - name: name
         label: نام محصول
         type: string
