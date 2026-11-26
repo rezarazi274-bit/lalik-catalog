@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff7f6">
+<meta name="description" content="کاتالوگ آنلاین فروشگاه Lalik">
+<title>Lalik | فروشگاه آرایشی و بهداشتی</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="topline"><a href="https://t.me/f2g2h" target="_blank" rel="noopener">✦ ارتباط و سفارش در تلگرام</a><span>زیبایی، ظرافت و اصالت</span></div>
+<header class="header">
+ <a class="logo" href="#"><span class="logo-flower">✿</span><span class="logo-type"><b>Lalik</b><small>BEAUTY & CARE</small></span></a>
+ <nav><a class="active" href="#">صفحه اصلی</a><a href="#products">محصولات</a><a href="#categories">دسته‌بندی‌ها</a><a href="#about">درباره ما</a></nav>
+ <div class="head-actions"><label class="search"><span>⌕</span><input id="search" placeholder="جستجو در محصولات..." type="search"></label><button class="cart-trigger" id="cart-open">سبد خرید <span id="cart-count">۰</span> ♡</button></div>
+</header>
+<main>
+ <section class="hero">
+  <img src="assets/images/lalik-hero.jpg" alt="محصولات آرایشی و بهداشتی فروشگاه Lalik">
+  <div class="hero-overlay"><span class="eyebrow">LALIK BEAUTY COLLECTION</span><h1>فروشگاه <strong>Lalik</strong></h1><p>زیبایی، ظرافت و اصالت</p><a href="#products" class="hero-btn">مشاهده محصولات <span>←</span></a></div>
+ </section>
+ <section class="categories" id="categories">
+  <div class="category-title"><span class="eyebrow">EXPLORE OUR COLLECTION</span><h2>دسته‌بندی محصولات</h2></div>
+  <div class="category-grid">
+   <button data-category="skincare"><span>✿</span>مراقبت از پوست</button>
+   <button data-category="makeup"><span>♢</span>لوازم آرایشی صورت</button>
+   <button data-category="makeup"><span>♡</span>آرایش چشم و لب</button>
+   <button data-category="hair"><span>❀</span>مراقبت از مو</button>
+   <button data-category="fragrance"><span>♧</span>عطر و ادکلن</button>
+   <button data-category="suncare"><span>☼</span>ضدآفتاب</button>
+  </div>
+ </section>
+ <section class="products-section" id="products">
+  <div class="section-heading"><div><span class="eyebrow">THE BEST OF LALIK</span><h2>محصولات پرفروش</h2></div><a href="#products" id="show-all">مشاهده همه محصولات ←</a></div>
+  <div class="filters" id="filters">
+   <button class="filter active" data-category="all">همه</button><button class="filter" data-category="skincare">مراقبت پوست</button><button class="filter" data-category="makeup">آرایشی</button><button class="filter" data-category="hair">مو</button><button class="filter" data-category="fragrance">عطر</button><button class="filter" data-category="suncare">ضدآفتاب</button>
+  </div>
+  <div class="product-grid" id="product-grid"><p class="loading">در حال بارگذاری محصولات...</p></div>
+ </section>
+ <section class="about" id="about"><span class="eyebrow">A TOUCH OF BEAUTY</span><h2>Lalik؛ زیبایی در جزئیات است</h2><p>محصولات آرایشی و بهداشتی مورد علاقه‌ات را انتخاب کن و سفارش خودت را از طریق تلگرام برای ما بفرست.</p></section>
+</main>
+<footer><a class="footer-logo" href="#">Lalik</a><span>© <span id="year"></span> فروشگاه Lalik</span><a href="https://t.me/f2g2h" target="_blank" rel="noopener">تلگرام فروشگاه</a></footer>
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cart-drawer">
+ <div class="drawer-head"><h2>سبد خرید شما</h2><button id="cart-close" aria-label="بستن">×</button></div>
+ <div id="cart-items" class="cart-items"><p class="empty">سبد خرید هنوز خالی است.</p></div>
+ <div class="cart-bottom"><div class="total"><span>مبلغ کل</span><b id="cart-total">۰ تومان</b></div><button class="checkout" id="checkout">ادامه سفارش در تلگرام</button><small>متن سفارش آماده می‌شود؛ ارسال نهایی با تأیید شما در تلگرام انجام می‌شود.</small></div>
+</aside>
+<script src="assets/js/app.js"></script>
+</body></html>

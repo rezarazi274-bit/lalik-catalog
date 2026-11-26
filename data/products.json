@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "کرم پودر",
+    "brand": "لالیک",
+    "category": "makeup",
+    "price": 2200000,
+    "image": "assets/images/products/foundation.jpg",
+    "description": "نمونه محصول؛ مشخصات واقعی را جایگزین کنید.",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "ریمل حجم‌دهنده",
+    "brand": "لالیک",
+    "category": "makeup",
+    "price": 1200000,
+    "image": "assets/images/products/mascara.jpg",
+    "description": "نمونه محصول؛ مشخصات واقعی را جایگزین کنید.",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "رژ لب مات",
+    "brand": "لالیک",
+    "category": "makeup",
+    "price": 855000,
+    "image": "assets/images/products/lipstick.jpg",
+    "description": "نمونه محصول؛ مشخصات واقعی را جایگزین کنید.",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "کرم آبرسان",
+    "brand": "لالیک",
+    "category": "skincare",
+    "price": 1530000,
+    "image": "assets/images/products/cream.jpg",
+    "description": "نمونه محصول؛ مشخصات واقعی را جایگزین کنید.",
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "عطر زنانه",
+    "brand": "لالیک",
+    "category": "fragrance",
+    "price": 2000000,
+    "image": "assets/images/products/perfume.jpg",
+    "description": "نمونه محصول؛ مشخصات واقعی را جایگزین کنید.",
+    "available": true
+  },
+  {
+    "id": 6,
+    "name": "کرم مراقبت پوست",
+    "brand": "لالیک",
+    "category": "skincare",
+    "price": 950000,
+    "image": "assets/images/products/skincare.jpg",
+    "description": "نمونه محصول؛ مشخصات واقعی را جایگزین کنید.",
+    "available": true
+  }
+]
