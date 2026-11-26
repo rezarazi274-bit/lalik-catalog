@@ -58,5 +58,15 @@
     "image": "assets/images/products/skincare.jpg",
     "description": "نمونه محصول؛ مشخصات واقعی را جایگزین کنید.",
     "available": true
+  },
+  {
+    "id": 7,
+    "name": "رژلب",
+    "brand": "لالیک",
+    "category": "Skincare",
+    "price": 100000,
+    "image": "assets/images/products/20261116115435-1.jpg",
+    "description": "سلامت شما آرزوی ماست",
+    "available": true
   }
 ]
